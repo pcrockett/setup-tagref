@@ -5,10 +5,10 @@ description: 'Installs Tagref in your GitHub workflows'
 inputs:
   version:
     description: 'Version to install, ex: 1.13.0'
-    default: '1.14.0'
+    default: '1.14.1'
   checksum:
     description: 'SHA256 checksum of download artifact'
-    default: '8889b8ce15c4e6dbafe36660723602e3a2a4ba0c5b7ffbd7b9167451fceef8c4'
+    default: '710a59b9bfa2236faae1ae9e8bd935f16a7c347f5b1605af3381d37d4f79b419'
 
 runs:
   using: "composite"
